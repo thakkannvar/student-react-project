@@ -134,4 +134,5 @@ MAILERS = {
 
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
+    "https://your-react-project.vercel.app",
 ]
